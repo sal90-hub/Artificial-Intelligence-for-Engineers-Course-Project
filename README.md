@@ -1,2 +1,5 @@
-# Artificial-Intelligence-for-Engineers-Course-Project
-Predictive Maintenance and Industrial Equipment Fault Detection Using Random Forest, SVM, &amp; MLP
+# Predictive Maintenance and Industrial Equipment Fault Detection Using Random Forest, SVM, & MLP
+
+The primary objective of this project is to build a machine learning workflow for predictive maintenance and industrial equipment fault detection using Random Forest, SVM, and MLP classifiers. It translates sensor telemetry and operating conditions into fault predictions to help identify potential failures before unplanned downtime occurs. In addition to comparing model behavior, the notebook demonstrates how structured preprocessing and tabular features support reliable classification across equipment states. 📊🎯
+
+This notebook does not take interactive text prompts during training, instead, its input is an interactive file upload widget (Colab `files.upload()`) expecting `ai4i2020.csv` from the [AI4I 2020 Predictive Maintenance Dataset](https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020) (10,000 rows, 14 columns including `Type`, `Air temperature [K]`, `Process temperature [K]`, `Rotational speed [rpm]`, `Torque [Nm]`, `Tool wear [min]`, `Machine failure`, and failure flags `TWF`, `HDF`, `PWF`, `OSF`, `RNF`).
